@@ -1,3 +1,5 @@
+> **This project has moved.** Its home is now <https://git.mssj.me/jobmachine/maubot-ticker>. This GitHub repository is a mirror of that one; please go there for the latest code and releases.
+
 ## deprecation notice
 the rapidapi endpoint that this plugin uses has had background changes that have made it complicated for new users to configure.
 
